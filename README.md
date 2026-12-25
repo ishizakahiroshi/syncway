@@ -186,7 +186,7 @@ In addition to the per-option env vars in the table above (`REMOTE_PATH`, `LOCAL
 - Pass the real connection values (host / key path / container name) from your own local config. Keep them out of the repo.
 - Trailing slashes follow rsync semantics; the scripts normalize the source/destination so `myproj` and `myproj/` behave the same.
 - `docs/local/` and `.claude/` are gitignored for local-only operational notes and settings.
-- Installing `rsync` on Windows: Syncway has been tested with Scoop's cwrsync (`scoop install rsync`), but any cwrsync-compatible build resolved by `Get-Command rsync.exe` works (Chocolatey, winget, MSYS2 pacman, etc.). To pin a specific binary, set `SYNCWAY_RSYNC` to its full path.
+- Installing `rsync` on Windows: Syncway has been tested with Scoop's cwrsync (`scoop install cwrsync`), but any cwrsync-compatible build resolved by `Get-Command rsync.exe` works (Chocolatey, winget, MSYS2 pacman, etc.). To pin a specific binary, set `SYNCWAY_RSYNC` to its full path.
 
 ### SSH host key policy (TOFU)
 

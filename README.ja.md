@@ -181,7 +181,7 @@ AI コーディングエージェント（Claude Code / Codex / Cursor など）
 - 接続先の実値（host / 鍵パス / コンテナ名）は各自のローカル設定から渡してください。リポジトリには入れないこと。
 - 末尾スラッシュは rsync の意味論に従います。スクリプトが送信元/宛先を正規化するので `myproj` と `myproj/` は同じ挙動になります。
 - `docs/local/` と `.claude/` は、ローカル限定の運用メモ・設定用に gitignore 済みです。
-- Windows での `rsync` 導入: Syncway は Scoop の cwrsync（`scoop install rsync`）で動作確認していますが、`Get-Command rsync.exe` で解決できる cwrsync 互換ビルドなら他のパッケージマネージャ（Chocolatey / winget / MSYS2 pacman など）でも動きます。特定のバイナリに固定したい場合は `SYNCWAY_RSYNC` に絶対パスを設定してください。
+- Windows での `rsync` 導入: Syncway は Scoop の cwrsync（`scoop install cwrsync`）で動作確認していますが、`Get-Command rsync.exe` で解決できる cwrsync 互換ビルドなら他のパッケージマネージャ（Chocolatey / winget / MSYS2 pacman など）でも動きます。特定のバイナリに固定したい場合は `SYNCWAY_RSYNC` に絶対パスを設定してください。
 
 ### SSH ホスト鍵ポリシー (TOFU)
 
