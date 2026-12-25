@@ -247,7 +247,7 @@ function Invoke-Rsync {
     # Default: native rsync.exe only (e.g. cwrsync). No automatic WSL fallback.
     $rsyncExe = Get-NativeRsync
     if (-not $rsyncExe) {
-        throw "rsync.exe was not found. Install it (e.g. 'scoop install rsync'), or pass -UseWsl / SYNCWAY_USE_WSL=1 to use WSL's rsync."
+        throw "rsync.exe was not found. Install it (e.g. 'scoop install cwrsync'), or pass -UseWsl / SYNCWAY_USE_WSL=1 to use WSL's rsync."
     }
     # cwrsync is cygwin-based: a Windows "C:\..." path is read as host:path,
     # so convert source + key to /cygdrive form and use cwrsync's own ssh.
